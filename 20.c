@@ -1,25 +1,34 @@
-#include<stdio.h>
+#include <stdio.h>
 
-int sum(int a[],int n)
+
+int sumArray(int arr[], int n)
 {
-    int i,s=0;
+    int i, sum = 0;
 
-    for(i=0;i<n;i++)
-        s+=a[i];
+    for(i = 0; i < n; i++)
+    {
+        sum = sum + arr[i];
+    }
 
-    return s;
+    return sum;
 }
 
 int main()
 {
-    int arr[5],i;
+    int arr[100], n, i, result;
 
-    printf("Enter 5 numbers:\n");
+    printf("Enter number of elements in the array: ");
+    scanf("%d", &n);
 
-    for(i=0;i<5;i++)
-    scanf("%d",&arr[i]);
+    printf("Enter the array elements:\n");
+    for(i = 0; i < n; i++)
+    {
+        scanf("%d", &arr[i]);
+    }
 
-    printf("Sum = %d",sum(arr,5));
+    result = sumArray(arr, n);
+
+    printf("Sum of array elements = %d", result);
 
     return 0;
 }

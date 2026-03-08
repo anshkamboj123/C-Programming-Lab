@@ -1,24 +1,25 @@
-#include<stdio.h>
+#include <stdio.h>
 
-void circle(float r)
+
+float area(float r)
 {
-    float area,c;
+    return 3.14 * r * r;
+}
 
-    area=3.14*r*r;
-    c=2*3.14*r;
-
-    printf("Area = %f\n",area);
-    printf("Circumference = %f",c);
+float circumference(float r)
+{
+    return 2 * 3.14 * r;
 }
 
 int main()
 {
-    float r;
+    float radius;
 
-    printf("Enter radius: ");
-    scanf("%f",&r);
+    printf("Enter the radius of the circle: ");
+    scanf("%f", &radius);
 
-    circle(r);
+    printf("Area of the circle = %.2f\n", area(radius));
+    printf("Circumference of the circle = %.2f\n", circumference(radius));
 
     return 0;
 }
